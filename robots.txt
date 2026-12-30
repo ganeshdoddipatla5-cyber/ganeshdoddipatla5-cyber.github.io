@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ganeshdoddipatla5-cyber.github.io/sitemap.xml
